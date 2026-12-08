@@ -1,6 +1,8 @@
 """Trois fonctions fabriquées dans une boucle. Qu'affiche-t-on ?"""
 
-fs = [lambda: i for i in range(3)]
+fs = []
+for i in range(3):
+    fs.append(lambda: i)
 print([f() for f in fs])
 
 gs = []

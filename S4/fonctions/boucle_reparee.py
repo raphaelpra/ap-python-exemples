@@ -1,7 +1,9 @@
 """Deux façons de figer la valeur au moment de la création."""
 
 # 1. une valeur par défaut : évaluée au `def` (ou au `lambda`), comme en S1
-fs = [lambda i=i: i for i in range(3)]
+fs = []
+for i in range(3):
+    fs.append(lambda i=i: i)
 print([f() for f in fs])
 
 
@@ -10,5 +12,7 @@ def times(w):
     return lambda x: w * x
 
 
-gs = [times(w) for w in (1, 10, 100)]
+gs = []
+for w in (1, 10, 100):
+    gs.append(times(w))
 print([g(1) for g in gs])
