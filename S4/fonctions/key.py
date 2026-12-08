@@ -1,6 +1,6 @@
 """Une fonction, c'est une valeur : on peut la ranger, la passer, la renvoyer."""
 
-words = ["ccc", "a", "bb"]
+words = ["aaa", "b", "cc"]
 
 print(sorted(words))
 print(sorted(words, key=len))
